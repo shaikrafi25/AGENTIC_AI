@@ -1,0 +1,13 @@
+﻿feedback_id,order_id,rating,feedback,created_at
+1,ORD0553,5,Excellent product and fast delivery.,2026-12-16T09:53:47.166252
+2,ORD0553,5,Excellent product and fast delivery.,2026-12-16T09:54:54.904040
+3,ORD0004,5,Excellent product and very fast delivery.,2026-12-16T10:03:21.803048
+4,ORD0019,4,Good quality and worth the money.,2026-12-16T10:03:21.803048
+5,ORD0028,2,Product quality was disappointing.,2026-12-16T10:03:21.803048
+6,ORD0029,1,Received a damaged product. Not satisfied.,2026-12-16T10:03:21.803048
+7,ORD0031,3,Average experience. There is room for improvement.,2026-12-16T10:03:21.803048
+8,ORD0032,5,Very happy with my purchase. Works perfectly.,2026-12-16T10:03:21.803048
+9,ORD0034,2,The product did not meet my expectations.,2026-12-16T10:03:21.803048
+10,ORD0038,4,"Good product, but delivery could be faster.",2026-12-16T10:03:21.803048
+11,ORD0039,1,Poor quality. I am disappointed with this purchase.,2026-12-16T10:03:21.803048
+12,ORD0044,3,It is okay for the price.,2026-12-16T10:03:21.803048

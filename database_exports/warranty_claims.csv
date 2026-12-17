@@ -1,0 +1,3 @@
+﻿claim_id,order_id,customer_id,product_id,issue,status,created_at
+WAR_8559598079,ORD0001,CUST0092,P001,Smartphone is not charging properly,submitted,2026-12-15T09:40:50.659155
+WAR_751A637C5E,ORD0553,CUST0147,P003,Headphones are producing distorted sound,submitted,2026-12-15T09:45:39.588089

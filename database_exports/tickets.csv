@@ -1,0 +1,303 @@
+﻿ticket_id,customer_id,order_id,subject,description,status,priority,created_at,updated_at
+TKT0001,CUST0007,ORD0207,Payment issue,Customer contacted support for assistance.,closed,low,2026-10-24T09:32:58.071068,2026-10-24T09:32:58.071068
+TKT0002,CUST0089,ORD0598,Payment issue,Customer contacted support for assistance.,open,high,2026-10-16T09:32:58.071068,2026-10-16T09:32:58.071068
+TKT0003,CUST0158,ORD0538,Product damaged,Customer contacted support for assistance.,open,normal,2026-09-30T09:32:58.071068,2026-09-30T09:32:58.071068
+TKT0004,CUST0200,ORD0162,Payment issue,Customer contacted support for assistance.,in_progress,low,2026-12-04T09:32:58.071068,2026-12-04T09:32:58.071068
+TKT0005,CUST0189,ORD0488,Order status enquiry,Customer contacted support for assistance.,closed,high,2026-12-15T09:32:58.071068,2026-12-15T09:32:58.071068
+TKT0006,CUST0009,ORD0529,Product damaged,Customer contacted support for assistance.,closed,normal,2026-11-10T09:32:58.071068,2026-11-10T09:32:58.071068
+TKT0007,CUST0119,ORD0200,Refund request,Customer contacted support for assistance.,open,low,2026-12-05T09:32:58.071068,2026-12-05T09:32:58.071068
+TKT0008,CUST0034,ORD0552,Refund request,Customer contacted support for assistance.,in_progress,low,2026-11-12T09:32:58.071068,2026-11-12T09:32:58.071068
+TKT0009,CUST0171,ORD0083,Product damaged,Customer contacted support for assistance.,closed,high,2026-10-03T09:32:58.071068,2026-10-03T09:32:58.071068
+TKT0010,CUST0094,ORD0529,Product replacement,Customer contacted support for assistance.,open,high,2026-10-19T09:32:58.071068,2026-10-19T09:32:58.071068
+TKT0011,CUST0108,ORD0267,Refund request,Customer contacted support for assistance.,closed,low,2026-10-23T09:32:58.071068,2026-10-23T09:32:58.071068
+TKT0012,CUST0148,ORD0491,Product damaged,Customer contacted support for assistance.,open,low,2026-11-01T09:32:58.071068,2026-11-01T09:32:58.071068
+TKT0013,CUST0125,ORD0463,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-09-26T09:32:58.071068,2026-09-26T09:32:58.071068
+TKT0014,CUST0029,ORD0318,Product damaged,Customer contacted support for assistance.,closed,low,2026-11-16T09:32:58.071068,2026-11-16T09:32:58.071068
+TKT0015,CUST0021,ORD0523,Product replacement,Customer contacted support for assistance.,closed,normal,2026-11-22T09:32:58.071068,2026-11-22T09:32:58.071068
+TKT0016,CUST0179,ORD0568,Product replacement,Customer contacted support for assistance.,in_progress,normal,2026-11-19T09:32:58.071068,2026-11-19T09:32:58.071068
+TKT0017,CUST0041,ORD0074,Product replacement,Customer contacted support for assistance.,open,high,2026-10-31T09:32:58.071068,2026-10-31T09:32:58.071068
+TKT0018,CUST0116,ORD0325,Product damaged,Customer contacted support for assistance.,open,high,2026-11-07T09:32:58.071068,2026-11-07T09:32:58.071068
+TKT0019,CUST0092,ORD0099,Order status enquiry,Customer contacted support for assistance.,open,low,2026-10-24T09:32:58.071068,2026-10-24T09:32:58.071068
+TKT0020,CUST0039,ORD0588,Order delivery delay,Customer contacted support for assistance.,open,low,2026-10-29T09:32:58.071068,2026-10-29T09:32:58.071068
+TKT0021,CUST0167,ORD0269,Payment issue,Customer contacted support for assistance.,closed,normal,2026-10-05T09:32:58.071068,2026-10-05T09:32:58.071068
+TKT0022,CUST0002,ORD0370,Payment issue,Customer contacted support for assistance.,open,low,2026-12-11T09:32:58.071068,2026-12-11T09:32:58.071068
+TKT0023,CUST0105,ORD0024,Warranty support,Customer contacted support for assistance.,closed,normal,2026-09-19T09:32:58.071068,2026-09-19T09:32:58.071068
+TKT0024,CUST0120,ORD0273,Payment issue,Customer contacted support for assistance.,open,normal,2026-10-24T09:32:58.071068,2026-10-24T09:32:58.071068
+TKT0025,CUST0045,ORD0298,Order status enquiry,Customer contacted support for assistance.,open,normal,2026-11-07T09:32:58.071068,2026-11-07T09:32:58.071068
+TKT0026,CUST0060,ORD0542,Warranty support,Customer contacted support for assistance.,closed,high,2026-12-15T09:32:58.071068,2026-12-15T09:32:58.071068
+TKT0027,CUST0177,ORD0273,Refund request,Customer contacted support for assistance.,closed,normal,2026-12-14T09:32:58.071068,2026-12-14T09:32:58.071068
+TKT0028,CUST0139,ORD0440,Product replacement,Customer contacted support for assistance.,open,low,2026-10-19T09:32:58.071068,2026-10-19T09:32:58.071068
+TKT0029,CUST0186,ORD0186,Order delivery delay,Customer contacted support for assistance.,open,high,2026-12-09T09:32:58.071068,2026-12-09T09:32:58.071068
+TKT0030,CUST0083,ORD0488,Product replacement,Customer contacted support for assistance.,in_progress,low,2026-10-11T09:32:58.071068,2026-10-11T09:32:58.071068
+TKT0031,CUST0081,ORD0545,Warranty support,Customer contacted support for assistance.,in_progress,high,2026-11-26T09:32:58.071068,2026-11-26T09:32:58.071068
+TKT0032,CUST0129,ORD0096,Order delivery delay,Customer contacted support for assistance.,open,normal,2026-09-20T09:32:58.071068,2026-09-20T09:32:58.071068
+TKT0033,CUST0106,ORD0532,Refund request,Customer contacted support for assistance.,open,high,2026-11-11T09:32:58.071068,2026-11-11T09:32:58.071068
+TKT0034,CUST0052,ORD0011,Payment issue,Customer contacted support for assistance.,open,normal,2026-10-06T09:32:58.071068,2026-10-06T09:32:58.071068
+TKT0035,CUST0040,ORD0483,Refund request,Customer contacted support for assistance.,in_progress,high,2026-10-06T09:32:58.071068,2026-10-06T09:32:58.071068
+TKT0036,CUST0147,ORD0060,Refund request,Customer contacted support for assistance.,closed,high,2026-10-22T09:32:58.071068,2026-10-22T09:32:58.071068
+TKT0037,CUST0075,ORD0025,Order status enquiry,Customer contacted support for assistance.,closed,normal,2026-12-04T09:32:58.071068,2026-12-04T09:32:58.071068
+TKT0038,CUST0131,ORD0301,Order status enquiry,Customer contacted support for assistance.,in_progress,high,2026-09-26T09:32:58.071068,2026-09-26T09:32:58.071068
+TKT0039,CUST0136,ORD0115,Refund request,Customer contacted support for assistance.,open,low,2026-10-09T09:32:58.071068,2026-10-09T09:32:58.071068
+TKT0040,CUST0103,ORD0492,Order status enquiry,Customer contacted support for assistance.,closed,low,2026-11-26T09:32:58.071068,2026-11-26T09:32:58.071068
+TKT0041,CUST0082,ORD0307,Refund request,Customer contacted support for assistance.,open,normal,2026-10-26T09:32:58.071068,2026-10-26T09:32:58.071068
+TKT0042,CUST0176,ORD0320,Order delivery delay,Customer contacted support for assistance.,in_progress,high,2026-11-09T09:32:58.071068,2026-11-09T09:32:58.071068
+TKT0043,CUST0026,ORD0433,Payment issue,Customer contacted support for assistance.,in_progress,normal,2026-12-15T09:32:58.071068,2026-12-15T09:32:58.071068
+TKT0044,CUST0027,ORD0081,Payment issue,Customer contacted support for assistance.,closed,low,2026-09-24T09:32:58.071068,2026-09-24T09:32:58.071068
+TKT0045,CUST0117,ORD0278,Warranty support,Customer contacted support for assistance.,open,low,2026-10-05T09:32:58.071068,2026-10-05T09:32:58.071068
+TKT0046,CUST0169,ORD0236,Product damaged,Customer contacted support for assistance.,in_progress,normal,2026-09-29T09:32:58.071068,2026-09-29T09:32:58.071068
+TKT0047,CUST0107,ORD0354,Order status enquiry,Customer contacted support for assistance.,closed,low,2026-11-18T09:32:58.071068,2026-11-18T09:32:58.071068
+TKT0048,CUST0087,ORD0129,Warranty support,Customer contacted support for assistance.,closed,normal,2026-09-25T09:32:58.071068,2026-09-25T09:32:58.071068
+TKT0049,CUST0045,ORD0520,Product damaged,Customer contacted support for assistance.,closed,low,2026-12-04T09:32:58.071068,2026-12-04T09:32:58.071068
+TKT0050,CUST0088,ORD0080,Payment issue,Customer contacted support for assistance.,closed,high,2026-10-14T09:32:58.071068,2026-10-14T09:32:58.071068
+TKT0051,CUST0124,ORD0153,Order delivery delay,Customer contacted support for assistance.,open,normal,2026-09-23T09:32:58.071068,2026-09-23T09:32:58.071068
+TKT0052,CUST0175,ORD0500,Refund request,Customer contacted support for assistance.,open,high,2026-11-05T09:32:58.071068,2026-11-05T09:32:58.071068
+TKT0053,CUST0191,ORD0238,Payment issue,Customer contacted support for assistance.,in_progress,high,2026-09-27T09:32:58.071068,2026-09-27T09:32:58.071068
+TKT0054,CUST0098,ORD0596,Warranty support,Customer contacted support for assistance.,in_progress,normal,2026-11-06T09:32:58.071068,2026-11-06T09:32:58.071068
+TKT0055,CUST0130,ORD0256,Product damaged,Customer contacted support for assistance.,in_progress,low,2026-10-15T09:32:58.071068,2026-10-15T09:32:58.071068
+TKT0056,CUST0088,ORD0264,Order delivery delay,Customer contacted support for assistance.,in_progress,low,2026-11-23T09:32:58.071068,2026-11-23T09:32:58.071068
+TKT0057,CUST0148,ORD0185,Product replacement,Customer contacted support for assistance.,open,normal,2026-11-29T09:32:58.071068,2026-11-29T09:32:58.071068
+TKT0058,CUST0038,ORD0476,Order status enquiry,Customer contacted support for assistance.,closed,low,2026-11-24T09:32:58.071068,2026-11-24T09:32:58.071068
+TKT0059,CUST0136,ORD0065,Warranty support,Customer contacted support for assistance.,in_progress,low,2026-09-20T09:32:58.071068,2026-09-20T09:32:58.071068
+TKT0060,CUST0135,ORD0172,Warranty support,Customer contacted support for assistance.,closed,low,2026-12-13T09:32:58.071068,2026-12-13T09:32:58.071068
+TKT0061,CUST0119,ORD0361,Payment issue,Customer contacted support for assistance.,closed,low,2026-11-08T09:32:58.071068,2026-11-08T09:32:58.071068
+TKT0062,CUST0148,ORD0477,Order delivery delay,Customer contacted support for assistance.,closed,low,2026-12-04T09:32:58.071068,2026-12-04T09:32:58.071068
+TKT0063,CUST0161,ORD0084,Product damaged,Customer contacted support for assistance.,closed,low,2026-12-02T09:32:58.071068,2026-12-02T09:32:58.071068
+TKT0064,CUST0034,ORD0424,Warranty support,Customer contacted support for assistance.,in_progress,normal,2026-11-17T09:32:58.071068,2026-11-17T09:32:58.071068
+TKT0065,CUST0101,ORD0401,Refund request,Customer contacted support for assistance.,in_progress,low,2026-11-05T09:32:58.071068,2026-11-05T09:32:58.071068
+TKT0066,CUST0065,ORD0480,Payment issue,Customer contacted support for assistance.,open,low,2026-12-05T09:32:58.071068,2026-12-05T09:32:58.071068
+TKT0067,CUST0157,ORD0322,Warranty support,Customer contacted support for assistance.,in_progress,high,2026-11-10T09:32:58.071068,2026-11-10T09:32:58.071068
+TKT0068,CUST0051,ORD0585,Order delivery delay,Customer contacted support for assistance.,closed,normal,2026-11-24T09:32:58.071068,2026-11-24T09:32:58.071068
+TKT0069,CUST0018,ORD0343,Product damaged,Customer contacted support for assistance.,open,low,2026-12-14T09:32:58.071068,2026-12-14T09:32:58.071068
+TKT0070,CUST0039,ORD0139,Order delivery delay,Customer contacted support for assistance.,closed,high,2026-11-28T09:32:58.071068,2026-11-28T09:32:58.071068
+TKT0071,CUST0172,ORD0060,Payment issue,Customer contacted support for assistance.,in_progress,low,2026-12-01T09:32:58.071068,2026-12-01T09:32:58.071068
+TKT0072,CUST0062,ORD0518,Product damaged,Customer contacted support for assistance.,in_progress,normal,2026-10-03T09:32:58.071068,2026-10-03T09:32:58.071068
+TKT0073,CUST0157,ORD0398,Refund request,Customer contacted support for assistance.,closed,normal,2026-10-10T09:32:58.071068,2026-10-10T09:32:58.071068
+TKT0074,CUST0192,ORD0557,Refund request,Customer contacted support for assistance.,open,normal,2026-10-25T09:32:58.071068,2026-10-25T09:32:58.071068
+TKT0075,CUST0187,ORD0474,Order delivery delay,Customer contacted support for assistance.,open,normal,2026-09-20T09:32:58.071068,2026-09-20T09:32:58.071068
+TKT0076,CUST0068,ORD0299,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-10-07T09:32:58.071068,2026-10-07T09:32:58.071068
+TKT0077,CUST0146,ORD0116,Order status enquiry,Customer contacted support for assistance.,closed,high,2026-10-19T09:32:58.071068,2026-10-19T09:32:58.071068
+TKT0078,CUST0102,ORD0023,Payment issue,Customer contacted support for assistance.,open,high,2026-10-24T09:32:58.071068,2026-10-24T09:32:58.071068
+TKT0079,CUST0113,ORD0417,Refund request,Customer contacted support for assistance.,closed,high,2026-10-01T09:32:58.071068,2026-10-01T09:32:58.071068
+TKT0080,CUST0174,ORD0060,Refund request,Customer contacted support for assistance.,open,low,2026-11-15T09:32:58.071068,2026-11-15T09:32:58.071068
+TKT0081,CUST0008,ORD0595,Order delivery delay,Customer contacted support for assistance.,closed,normal,2026-10-15T09:32:58.071068,2026-10-15T09:32:58.071068
+TKT0082,CUST0143,ORD0127,Product replacement,Customer contacted support for assistance.,in_progress,normal,2026-11-15T09:32:58.071068,2026-11-15T09:32:58.071068
+TKT0083,CUST0156,ORD0517,Order status enquiry,Customer contacted support for assistance.,in_progress,low,2026-11-28T09:32:58.071068,2026-11-28T09:32:58.071068
+TKT0084,CUST0172,ORD0265,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-11-12T09:32:58.071068,2026-11-12T09:32:58.071068
+TKT0085,CUST0024,ORD0430,Payment issue,Customer contacted support for assistance.,in_progress,low,2026-11-27T09:32:58.071068,2026-11-27T09:32:58.071068
+TKT0086,CUST0155,ORD0018,Order delivery delay,Customer contacted support for assistance.,closed,low,2026-10-18T09:32:58.071068,2026-10-18T09:32:58.071068
+TKT0087,CUST0066,ORD0419,Warranty support,Customer contacted support for assistance.,open,high,2026-11-07T09:32:58.071068,2026-11-07T09:32:58.071068
+TKT0088,CUST0051,ORD0133,Payment issue,Customer contacted support for assistance.,in_progress,normal,2026-11-20T09:32:58.071068,2026-11-20T09:32:58.071068
+TKT0089,CUST0132,ORD0418,Product replacement,Customer contacted support for assistance.,closed,normal,2026-11-03T09:32:58.071068,2026-11-03T09:32:58.071068
+TKT0090,CUST0190,ORD0484,Payment issue,Customer contacted support for assistance.,in_progress,high,2026-10-10T09:32:58.071068,2026-10-10T09:32:58.071068
+TKT0091,CUST0172,ORD0028,Warranty support,Customer contacted support for assistance.,closed,low,2026-09-29T09:32:58.071068,2026-09-29T09:32:58.071068
+TKT0092,CUST0085,ORD0394,Product damaged,Customer contacted support for assistance.,in_progress,normal,2026-11-11T09:32:58.071068,2026-11-11T09:32:58.071068
+TKT0093,CUST0196,ORD0357,Refund request,Customer contacted support for assistance.,closed,normal,2026-10-10T09:32:58.071068,2026-10-10T09:32:58.071068
+TKT0094,CUST0058,ORD0498,Refund request,Customer contacted support for assistance.,in_progress,normal,2026-11-24T09:32:58.071068,2026-11-24T09:32:58.071068
+TKT0095,CUST0069,ORD0480,Order delivery delay,Customer contacted support for assistance.,open,normal,2026-10-12T09:32:58.071068,2026-10-12T09:32:58.071068
+TKT0096,CUST0199,ORD0135,Order delivery delay,Customer contacted support for assistance.,open,low,2026-10-30T09:32:58.071068,2026-10-30T09:32:58.071068
+TKT0097,CUST0090,ORD0550,Product replacement,Customer contacted support for assistance.,open,low,2026-12-02T09:32:58.071068,2026-12-02T09:32:58.071068
+TKT0098,CUST0043,ORD0428,Product replacement,Customer contacted support for assistance.,in_progress,low,2026-10-16T09:32:58.071068,2026-10-16T09:32:58.071068
+TKT0099,CUST0018,ORD0386,Refund request,Customer contacted support for assistance.,closed,high,2026-10-14T09:32:58.071068,2026-10-14T09:32:58.071068
+TKT0100,CUST0126,ORD0166,Payment issue,Customer contacted support for assistance.,closed,high,2026-11-09T09:32:58.071068,2026-11-09T09:32:58.071068
+TKT0101,CUST0073,ORD0191,Order delivery delay,Customer contacted support for assistance.,open,low,2026-11-09T09:32:58.071068,2026-11-09T09:32:58.071068
+TKT0102,CUST0024,ORD0508,Product replacement,Customer contacted support for assistance.,open,low,2026-10-14T09:32:58.071068,2026-10-14T09:32:58.071068
+TKT0103,CUST0086,ORD0356,Order status enquiry,Customer contacted support for assistance.,in_progress,normal,2026-10-30T09:32:58.071068,2026-10-30T09:32:58.071068
+TKT0104,CUST0012,ORD0566,Warranty support,Customer contacted support for assistance.,in_progress,normal,2026-12-02T09:32:58.071068,2026-12-02T09:32:58.071068
+TKT0105,CUST0050,ORD0579,Payment issue,Customer contacted support for assistance.,closed,normal,2026-10-15T09:32:58.071068,2026-10-15T09:32:58.071068
+TKT0106,CUST0047,ORD0289,Warranty support,Customer contacted support for assistance.,open,high,2026-11-03T09:32:58.071068,2026-11-03T09:32:58.071068
+TKT0107,CUST0149,ORD0345,Refund request,Customer contacted support for assistance.,in_progress,low,2026-10-01T09:32:58.071068,2026-10-01T09:32:58.071068
+TKT0108,CUST0168,ORD0281,Refund request,Customer contacted support for assistance.,closed,high,2026-09-22T09:32:58.071068,2026-09-22T09:32:58.071068
+TKT0109,CUST0148,ORD0440,Warranty support,Customer contacted support for assistance.,open,normal,2026-09-26T09:32:58.071068,2026-09-26T09:32:58.071068
+TKT0110,CUST0160,ORD0205,Product damaged,Customer contacted support for assistance.,open,high,2026-10-11T09:32:58.071068,2026-10-11T09:32:58.071068
+TKT0111,CUST0050,ORD0273,Product replacement,Customer contacted support for assistance.,in_progress,normal,2026-10-19T09:32:58.071068,2026-10-19T09:32:58.071068
+TKT0112,CUST0131,ORD0312,Order status enquiry,Customer contacted support for assistance.,open,normal,2026-10-16T09:32:58.071068,2026-10-16T09:32:58.071068
+TKT0113,CUST0127,ORD0111,Product damaged,Customer contacted support for assistance.,in_progress,high,2026-12-08T09:32:58.071068,2026-12-08T09:32:58.071068
+TKT0114,CUST0075,ORD0534,Product replacement,Customer contacted support for assistance.,open,low,2026-11-30T09:32:58.071068,2026-11-30T09:32:58.071068
+TKT0115,CUST0034,ORD0276,Warranty support,Customer contacted support for assistance.,in_progress,low,2026-09-16T09:32:58.071068,2026-09-16T09:32:58.071068
+TKT0116,CUST0116,ORD0056,Payment issue,Customer contacted support for assistance.,in_progress,high,2026-09-30T09:32:58.071068,2026-09-30T09:32:58.071068
+TKT0117,CUST0151,ORD0008,Order status enquiry,Customer contacted support for assistance.,closed,normal,2026-10-13T09:32:58.071068,2026-10-13T09:32:58.071068
+TKT0118,CUST0114,ORD0341,Order status enquiry,Customer contacted support for assistance.,closed,low,2026-11-14T09:32:58.071068,2026-11-14T09:32:58.071068
+TKT0119,CUST0200,ORD0181,Refund request,Customer contacted support for assistance.,open,high,2026-10-07T09:32:58.071068,2026-10-07T09:32:58.071068
+TKT0120,CUST0158,ORD0508,Product replacement,Customer contacted support for assistance.,in_progress,low,2026-11-27T09:32:58.071068,2026-11-27T09:32:58.071068
+TKT0121,CUST0159,ORD0520,Order status enquiry,Customer contacted support for assistance.,closed,low,2026-09-19T09:32:58.071068,2026-09-19T09:32:58.071068
+TKT0122,CUST0146,ORD0539,Product replacement,Customer contacted support for assistance.,open,normal,2026-11-02T09:32:58.071068,2026-11-02T09:32:58.071068
+TKT0123,CUST0187,ORD0501,Order delivery delay,Customer contacted support for assistance.,in_progress,high,2026-12-02T09:32:58.071068,2026-12-02T09:32:58.071068
+TKT0124,CUST0028,ORD0420,Order status enquiry,Customer contacted support for assistance.,closed,low,2026-10-20T09:32:58.071068,2026-10-20T09:32:58.071068
+TKT0125,CUST0189,ORD0598,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-12-11T09:32:58.071068,2026-12-11T09:32:58.071068
+TKT0126,CUST0144,ORD0048,Product damaged,Customer contacted support for assistance.,closed,normal,2026-10-28T09:32:58.071068,2026-10-28T09:32:58.071068
+TKT0127,CUST0025,ORD0107,Product replacement,Customer contacted support for assistance.,open,low,2026-10-28T09:32:58.071068,2026-10-28T09:32:58.071068
+TKT0128,CUST0190,ORD0163,Product replacement,Customer contacted support for assistance.,open,normal,2026-11-26T09:32:58.071068,2026-11-26T09:32:58.071068
+TKT0129,CUST0014,ORD0237,Product replacement,Customer contacted support for assistance.,open,high,2026-11-19T09:32:58.071068,2026-11-19T09:32:58.071068
+TKT0130,CUST0141,ORD0109,Product damaged,Customer contacted support for assistance.,open,normal,2026-10-17T09:32:58.071068,2026-10-17T09:32:58.071068
+TKT0131,CUST0122,ORD0086,Product damaged,Customer contacted support for assistance.,closed,low,2026-10-31T09:32:58.071068,2026-10-31T09:32:58.071068
+TKT0132,CUST0119,ORD0585,Order delivery delay,Customer contacted support for assistance.,in_progress,normal,2026-11-25T09:32:58.071068,2026-11-25T09:32:58.071068
+TKT0133,CUST0011,ORD0076,Order delivery delay,Customer contacted support for assistance.,in_progress,high,2026-09-19T09:32:58.071068,2026-09-19T09:32:58.071068
+TKT0134,CUST0148,ORD0177,Refund request,Customer contacted support for assistance.,in_progress,low,2026-11-14T09:32:58.071068,2026-11-14T09:32:58.071068
+TKT0135,CUST0088,ORD0444,Payment issue,Customer contacted support for assistance.,closed,normal,2026-11-17T09:32:58.071068,2026-11-17T09:32:58.071068
+TKT0136,CUST0041,ORD0382,Product damaged,Customer contacted support for assistance.,in_progress,low,2026-09-18T09:32:58.071068,2026-09-18T09:32:58.071068
+TKT0137,CUST0167,ORD0361,Warranty support,Customer contacted support for assistance.,closed,normal,2026-10-14T09:32:58.071068,2026-10-14T09:32:58.071068
+TKT0138,CUST0050,ORD0234,Order delivery delay,Customer contacted support for assistance.,in_progress,high,2026-10-15T09:32:58.071068,2026-10-15T09:32:58.071068
+TKT0139,CUST0069,ORD0220,Payment issue,Customer contacted support for assistance.,in_progress,low,2026-11-10T09:32:58.071068,2026-11-10T09:32:58.071068
+TKT0140,CUST0118,ORD0583,Product damaged,Customer contacted support for assistance.,in_progress,high,2026-09-18T09:32:58.071068,2026-09-18T09:32:58.071068
+TKT0141,CUST0018,ORD0467,Warranty support,Customer contacted support for assistance.,closed,low,2026-10-12T09:32:58.071068,2026-10-12T09:32:58.071068
+TKT0142,CUST0042,ORD0265,Order status enquiry,Customer contacted support for assistance.,open,low,2026-10-13T09:32:58.071068,2026-10-13T09:32:58.071068
+TKT0143,CUST0163,ORD0514,Order delivery delay,Customer contacted support for assistance.,closed,low,2026-10-01T09:32:58.071068,2026-10-01T09:32:58.071068
+TKT0144,CUST0176,ORD0410,Order delivery delay,Customer contacted support for assistance.,open,high,2026-11-27T09:32:58.071068,2026-11-27T09:32:58.071068
+TKT0145,CUST0153,ORD0529,Product damaged,Customer contacted support for assistance.,in_progress,high,2026-09-23T09:32:58.071068,2026-09-23T09:32:58.071068
+TKT0146,CUST0112,ORD0165,Order status enquiry,Customer contacted support for assistance.,in_progress,low,2026-11-17T09:32:58.071068,2026-11-17T09:32:58.071068
+TKT0147,CUST0069,ORD0058,Order status enquiry,Customer contacted support for assistance.,in_progress,high,2026-10-22T09:32:58.071068,2026-10-22T09:32:58.071068
+TKT0148,CUST0047,ORD0339,Refund request,Customer contacted support for assistance.,in_progress,high,2026-10-02T09:32:58.071068,2026-10-02T09:32:58.071068
+TKT0149,CUST0003,ORD0116,Warranty support,Customer contacted support for assistance.,in_progress,low,2026-09-23T09:32:58.071068,2026-09-23T09:32:58.071068
+TKT0150,CUST0069,ORD0168,Order status enquiry,Customer contacted support for assistance.,open,low,2026-11-24T09:32:58.071068,2026-11-24T09:32:58.071068
+TKT0151,CUST0139,ORD0243,Product replacement,Customer contacted support for assistance.,open,high,2026-10-21T09:32:58.071068,2026-10-21T09:32:58.071068
+TKT0152,CUST0171,ORD0011,Order delivery delay,Customer contacted support for assistance.,in_progress,normal,2026-11-16T09:32:58.071068,2026-11-16T09:32:58.071068
+TKT0153,CUST0020,ORD0203,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-10-26T09:32:58.071068,2026-10-26T09:32:58.071068
+TKT0154,CUST0160,ORD0307,Product replacement,Customer contacted support for assistance.,in_progress,low,2026-11-30T09:32:58.071068,2026-11-30T09:32:58.071068
+TKT0155,CUST0142,ORD0227,Product damaged,Customer contacted support for assistance.,open,normal,2026-10-19T09:32:58.071068,2026-10-19T09:32:58.071068
+TKT0156,CUST0023,ORD0511,Refund request,Customer contacted support for assistance.,closed,high,2026-10-08T09:32:58.071068,2026-10-08T09:32:58.071068
+TKT0157,CUST0115,ORD0454,Order status enquiry,Customer contacted support for assistance.,open,high,2026-09-22T09:32:58.071068,2026-09-22T09:32:58.071068
+TKT0158,CUST0079,ORD0171,Order delivery delay,Customer contacted support for assistance.,open,normal,2026-10-19T09:32:58.071068,2026-10-19T09:32:58.071068
+TKT0159,CUST0093,ORD0115,Warranty support,Customer contacted support for assistance.,open,high,2026-11-28T09:32:58.071068,2026-11-28T09:32:58.071068
+TKT0160,CUST0074,ORD0255,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-09-18T09:32:58.071068,2026-09-18T09:32:58.071068
+TKT0161,CUST0200,ORD0317,Refund request,Customer contacted support for assistance.,open,high,2026-11-29T09:32:58.071068,2026-11-29T09:32:58.071068
+TKT0162,CUST0149,ORD0555,Warranty support,Customer contacted support for assistance.,open,normal,2026-10-06T09:32:58.071068,2026-10-06T09:32:58.071068
+TKT0163,CUST0164,ORD0578,Order delivery delay,Customer contacted support for assistance.,closed,high,2026-10-13T09:32:58.071068,2026-10-13T09:32:58.071068
+TKT0164,CUST0155,ORD0211,Product replacement,Customer contacted support for assistance.,closed,low,2026-11-04T09:32:58.071068,2026-11-04T09:32:58.071068
+TKT0165,CUST0196,ORD0113,Product damaged,Customer contacted support for assistance.,in_progress,low,2026-10-16T09:32:58.071068,2026-10-16T09:32:58.071068
+TKT0166,CUST0160,ORD0531,Refund request,Customer contacted support for assistance.,in_progress,low,2026-09-27T09:32:58.071068,2026-09-27T09:32:58.071068
+TKT0167,CUST0059,ORD0532,Order status enquiry,Customer contacted support for assistance.,open,low,2026-11-30T09:32:58.071068,2026-11-30T09:32:58.071068
+TKT0168,CUST0083,ORD0338,Product replacement,Customer contacted support for assistance.,open,high,2026-12-07T09:32:58.071068,2026-12-07T09:32:58.071068
+TKT0169,CUST0117,ORD0447,Warranty support,Customer contacted support for assistance.,open,high,2026-11-30T09:32:58.071068,2026-11-30T09:32:58.071068
+TKT0170,CUST0102,ORD0347,Refund request,Customer contacted support for assistance.,closed,low,2026-09-17T09:32:58.071068,2026-09-17T09:32:58.071068
+TKT0171,CUST0027,ORD0368,Refund request,Customer contacted support for assistance.,open,normal,2026-12-06T09:32:58.071068,2026-12-06T09:32:58.071068
+TKT0172,CUST0149,ORD0179,Product damaged,Customer contacted support for assistance.,in_progress,low,2026-09-27T09:32:58.071068,2026-09-27T09:32:58.071068
+TKT0173,CUST0076,ORD0393,Product replacement,Customer contacted support for assistance.,open,normal,2026-11-05T09:32:58.071068,2026-11-05T09:32:58.071068
+TKT0174,CUST0186,ORD0335,Order status enquiry,Customer contacted support for assistance.,open,high,2026-10-05T09:32:58.071068,2026-10-05T09:32:58.071068
+TKT0175,CUST0097,ORD0029,Order delivery delay,Customer contacted support for assistance.,in_progress,normal,2026-11-25T09:32:58.071068,2026-11-25T09:32:58.071068
+TKT0176,CUST0116,ORD0437,Order status enquiry,Customer contacted support for assistance.,open,low,2026-11-26T09:32:58.071068,2026-11-26T09:32:58.071068
+TKT0177,CUST0134,ORD0078,Order delivery delay,Customer contacted support for assistance.,closed,normal,2026-11-05T09:32:58.071068,2026-11-05T09:32:58.071068
+TKT0178,CUST0137,ORD0574,Product damaged,Customer contacted support for assistance.,in_progress,low,2026-11-06T09:32:58.071068,2026-11-06T09:32:58.071068
+TKT0179,CUST0030,ORD0423,Order delivery delay,Customer contacted support for assistance.,open,low,2026-10-15T09:32:58.071068,2026-10-15T09:32:58.071068
+TKT0180,CUST0023,ORD0583,Refund request,Customer contacted support for assistance.,open,normal,2026-10-01T09:32:58.071068,2026-10-01T09:32:58.071068
+TKT0181,CUST0034,ORD0007,Order delivery delay,Customer contacted support for assistance.,in_progress,low,2026-11-24T09:32:58.071068,2026-11-24T09:32:58.071068
+TKT0182,CUST0161,ORD0272,Order status enquiry,Customer contacted support for assistance.,in_progress,high,2026-10-28T09:32:58.071068,2026-10-28T09:32:58.071068
+TKT0183,CUST0039,ORD0547,Warranty support,Customer contacted support for assistance.,closed,high,2026-11-10T09:32:58.071068,2026-11-10T09:32:58.071068
+TKT0184,CUST0004,ORD0053,Payment issue,Customer contacted support for assistance.,in_progress,low,2026-09-23T09:32:58.071068,2026-09-23T09:32:58.071068
+TKT0185,CUST0165,ORD0037,Order status enquiry,Customer contacted support for assistance.,closed,normal,2026-11-15T09:32:58.071068,2026-11-15T09:32:58.071068
+TKT0186,CUST0121,ORD0290,Product replacement,Customer contacted support for assistance.,closed,normal,2026-09-27T09:32:58.071068,2026-09-27T09:32:58.071068
+TKT0187,CUST0114,ORD0150,Product damaged,Customer contacted support for assistance.,closed,low,2026-10-25T09:32:58.071068,2026-10-25T09:32:58.071068
+TKT0188,CUST0005,ORD0153,Payment issue,Customer contacted support for assistance.,in_progress,high,2026-10-25T09:32:58.071068,2026-10-25T09:32:58.071068
+TKT0189,CUST0112,ORD0256,Order status enquiry,Customer contacted support for assistance.,open,normal,2026-10-07T09:32:58.071068,2026-10-07T09:32:58.071068
+TKT0190,CUST0091,ORD0518,Warranty support,Customer contacted support for assistance.,open,normal,2026-11-09T09:32:58.071068,2026-11-09T09:32:58.071068
+TKT0191,CUST0066,ORD0425,Product damaged,Customer contacted support for assistance.,open,low,2026-10-16T09:32:58.071068,2026-10-16T09:32:58.071068
+TKT0192,CUST0119,ORD0468,Warranty support,Customer contacted support for assistance.,open,low,2026-11-08T09:32:58.071068,2026-11-08T09:32:58.071068
+TKT0193,CUST0174,ORD0299,Refund request,Customer contacted support for assistance.,closed,high,2026-11-07T09:32:58.071068,2026-11-07T09:32:58.071068
+TKT0194,CUST0105,ORD0274,Product replacement,Customer contacted support for assistance.,open,normal,2026-10-28T09:32:58.071068,2026-10-28T09:32:58.071068
+TKT0195,CUST0025,ORD0315,Order status enquiry,Customer contacted support for assistance.,in_progress,low,2026-12-15T09:32:58.071068,2026-12-15T09:32:58.071068
+TKT0196,CUST0140,ORD0277,Product damaged,Customer contacted support for assistance.,closed,normal,2026-11-04T09:32:58.071068,2026-11-04T09:32:58.071068
+TKT0197,CUST0099,ORD0401,Refund request,Customer contacted support for assistance.,open,low,2026-10-15T09:32:58.071068,2026-10-15T09:32:58.071068
+TKT0198,CUST0117,ORD0485,Order status enquiry,Customer contacted support for assistance.,open,high,2026-09-28T09:32:58.071068,2026-09-28T09:32:58.071068
+TKT0199,CUST0140,ORD0346,Warranty support,Customer contacted support for assistance.,open,high,2026-12-03T09:32:58.071068,2026-12-03T09:32:58.071068
+TKT0200,CUST0148,ORD0048,Product replacement,Customer contacted support for assistance.,in_progress,normal,2026-12-04T09:32:58.071068,2026-12-04T09:32:58.071068
+TKT0201,CUST0183,ORD0086,Product damaged,Customer contacted support for assistance.,in_progress,normal,2026-10-07T09:32:58.071068,2026-10-07T09:32:58.071068
+TKT0202,CUST0088,ORD0274,Order status enquiry,Customer contacted support for assistance.,open,normal,2026-10-07T09:32:58.071068,2026-10-07T09:32:58.071068
+TKT0203,CUST0002,ORD0048,Order delivery delay,Customer contacted support for assistance.,open,normal,2026-11-18T09:32:58.071068,2026-11-18T09:32:58.071068
+TKT0204,CUST0165,ORD0176,Order delivery delay,Customer contacted support for assistance.,closed,normal,2026-12-11T09:32:58.071068,2026-12-11T09:32:58.071068
+TKT0205,CUST0117,ORD0540,Order delivery delay,Customer contacted support for assistance.,closed,low,2026-12-04T09:32:58.071068,2026-12-04T09:32:58.071068
+TKT0206,CUST0017,ORD0316,Product replacement,Customer contacted support for assistance.,open,normal,2026-10-21T09:32:58.071068,2026-10-21T09:32:58.071068
+TKT0207,CUST0106,ORD0250,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-10-13T09:32:58.071068,2026-10-13T09:32:58.071068
+TKT0208,CUST0152,ORD0590,Order status enquiry,Customer contacted support for assistance.,closed,high,2026-11-24T09:32:58.071068,2026-11-24T09:32:58.071068
+TKT0209,CUST0022,ORD0296,Product replacement,Customer contacted support for assistance.,open,normal,2026-12-05T09:32:58.071068,2026-12-05T09:32:58.071068
+TKT0210,CUST0171,ORD0048,Order delivery delay,Customer contacted support for assistance.,closed,high,2026-12-15T09:32:58.071068,2026-12-15T09:32:58.071068
+TKT0211,CUST0150,ORD0072,Order status enquiry,Customer contacted support for assistance.,in_progress,normal,2026-11-20T09:32:58.071068,2026-11-20T09:32:58.071068
+TKT0212,CUST0161,ORD0319,Product damaged,Customer contacted support for assistance.,in_progress,normal,2026-11-06T09:32:58.071068,2026-11-06T09:32:58.071068
+TKT0213,CUST0181,ORD0447,Refund request,Customer contacted support for assistance.,open,normal,2026-11-28T09:32:58.071068,2026-11-28T09:32:58.071068
+TKT0214,CUST0005,ORD0434,Payment issue,Customer contacted support for assistance.,closed,normal,2026-12-13T09:32:58.071068,2026-12-13T09:32:58.071068
+TKT0215,CUST0151,ORD0108,Product damaged,Customer contacted support for assistance.,closed,normal,2026-09-16T09:32:58.071068,2026-09-16T09:32:58.071068
+TKT0216,CUST0190,ORD0599,Payment issue,Customer contacted support for assistance.,closed,high,2026-10-12T09:32:58.071068,2026-10-12T09:32:58.071068
+TKT0217,CUST0167,ORD0060,Order status enquiry,Customer contacted support for assistance.,in_progress,normal,2026-09-19T09:32:58.071068,2026-09-19T09:32:58.071068
+TKT0218,CUST0106,ORD0188,Order status enquiry,Customer contacted support for assistance.,closed,low,2026-10-26T09:32:58.071068,2026-10-26T09:32:58.071068
+TKT0219,CUST0156,ORD0505,Product replacement,Customer contacted support for assistance.,open,low,2026-11-10T09:32:58.071068,2026-11-10T09:32:58.071068
+TKT0220,CUST0098,ORD0231,Product replacement,Customer contacted support for assistance.,open,high,2026-12-03T09:32:58.071068,2026-12-03T09:32:58.071068
+TKT0221,CUST0193,ORD0594,Order delivery delay,Customer contacted support for assistance.,in_progress,low,2026-12-10T09:32:58.071068,2026-12-10T09:32:58.071068
+TKT0222,CUST0005,ORD0153,Payment issue,Customer contacted support for assistance.,in_progress,high,2026-10-14T09:32:58.071068,2026-10-14T09:32:58.071068
+TKT0223,CUST0151,ORD0593,Refund request,Customer contacted support for assistance.,open,high,2026-10-21T09:32:58.071068,2026-10-21T09:32:58.071068
+TKT0224,CUST0195,ORD0017,Refund request,Customer contacted support for assistance.,open,high,2026-10-18T09:32:58.071068,2026-10-18T09:32:58.071068
+TKT0225,CUST0037,ORD0151,Warranty support,Customer contacted support for assistance.,in_progress,high,2026-11-12T09:32:58.071068,2026-11-12T09:32:58.071068
+TKT0226,CUST0091,ORD0342,Order delivery delay,Customer contacted support for assistance.,open,low,2026-10-29T09:32:58.071068,2026-10-29T09:32:58.071068
+TKT0227,CUST0036,ORD0479,Refund request,Customer contacted support for assistance.,closed,high,2026-12-05T09:32:58.071068,2026-12-05T09:32:58.071068
+TKT0228,CUST0040,ORD0454,Product damaged,Customer contacted support for assistance.,in_progress,normal,2026-10-10T09:32:58.071068,2026-10-10T09:32:58.071068
+TKT0229,CUST0123,ORD0334,Warranty support,Customer contacted support for assistance.,in_progress,low,2026-10-28T09:32:58.071068,2026-10-28T09:32:58.071068
+TKT0230,CUST0078,ORD0132,Order status enquiry,Customer contacted support for assistance.,closed,high,2026-10-26T09:32:58.071068,2026-10-26T09:32:58.071068
+TKT0231,CUST0140,ORD0472,Refund request,Customer contacted support for assistance.,closed,normal,2026-10-28T09:32:58.071068,2026-10-28T09:32:58.071068
+TKT0232,CUST0062,ORD0468,Payment issue,Customer contacted support for assistance.,in_progress,normal,2026-11-16T09:32:58.071068,2026-11-16T09:32:58.071068
+TKT0233,CUST0063,ORD0498,Product replacement,Customer contacted support for assistance.,closed,low,2026-10-19T09:32:58.071068,2026-10-19T09:32:58.071068
+TKT0234,CUST0025,ORD0044,Payment issue,Customer contacted support for assistance.,in_progress,normal,2026-11-27T09:32:58.071068,2026-11-27T09:32:58.071068
+TKT0235,CUST0108,ORD0197,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-10-25T09:32:58.071068,2026-10-25T09:32:58.071068
+TKT0236,CUST0070,ORD0473,Refund request,Customer contacted support for assistance.,closed,high,2026-10-13T09:32:58.071068,2026-10-13T09:32:58.071068
+TKT0237,CUST0045,ORD0208,Order delivery delay,Customer contacted support for assistance.,closed,normal,2026-09-17T09:32:58.071068,2026-09-17T09:32:58.071068
+TKT0238,CUST0123,ORD0021,Order delivery delay,Customer contacted support for assistance.,closed,normal,2026-11-03T09:32:58.071068,2026-11-03T09:32:58.071068
+TKT0239,CUST0187,ORD0505,Refund request,Customer contacted support for assistance.,closed,low,2026-10-18T09:32:58.071068,2026-10-18T09:32:58.071068
+TKT0240,CUST0073,ORD0064,Product replacement,Customer contacted support for assistance.,in_progress,normal,2026-11-18T09:32:58.071068,2026-11-18T09:32:58.071068
+TKT0241,CUST0052,ORD0567,Product damaged,Customer contacted support for assistance.,open,low,2026-10-24T09:32:58.071068,2026-10-24T09:32:58.071068
+TKT0242,CUST0077,ORD0306,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-11-25T09:32:58.071068,2026-11-25T09:32:58.071068
+TKT0243,CUST0109,ORD0262,Order delivery delay,Customer contacted support for assistance.,open,low,2026-10-07T09:32:58.071068,2026-10-07T09:32:58.071068
+TKT0244,CUST0107,ORD0291,Payment issue,Customer contacted support for assistance.,open,normal,2026-12-02T09:32:58.071068,2026-12-02T09:32:58.071068
+TKT0245,CUST0109,ORD0324,Payment issue,Customer contacted support for assistance.,open,normal,2026-09-21T09:32:58.071068,2026-09-21T09:32:58.071068
+TKT0246,CUST0141,ORD0463,Order status enquiry,Customer contacted support for assistance.,open,normal,2026-11-10T09:32:58.071068,2026-11-10T09:32:58.071068
+TKT0247,CUST0055,ORD0397,Product replacement,Customer contacted support for assistance.,in_progress,high,2026-10-19T09:32:58.071068,2026-10-19T09:32:58.071068
+TKT0248,CUST0003,ORD0197,Payment issue,Customer contacted support for assistance.,in_progress,normal,2026-11-14T09:32:58.071068,2026-11-14T09:32:58.071068
+TKT0249,CUST0042,ORD0288,Order delivery delay,Customer contacted support for assistance.,open,high,2026-10-04T09:32:58.071068,2026-10-04T09:32:58.071068
+TKT0250,CUST0127,ORD0340,Warranty support,Customer contacted support for assistance.,closed,low,2026-10-11T09:32:58.071068,2026-10-11T09:32:58.071068
+TKT0251,CUST0102,ORD0341,Refund request,Customer contacted support for assistance.,open,high,2026-10-20T09:32:58.071068,2026-10-20T09:32:58.071068
+TKT0252,CUST0092,ORD0108,Product damaged,Customer contacted support for assistance.,in_progress,low,2026-11-13T09:32:58.071068,2026-11-13T09:32:58.071068
+TKT0253,CUST0198,ORD0137,Warranty support,Customer contacted support for assistance.,open,normal,2026-10-01T09:32:58.071068,2026-10-01T09:32:58.071068
+TKT0254,CUST0111,ORD0557,Order delivery delay,Customer contacted support for assistance.,open,normal,2026-11-22T09:32:58.071068,2026-11-22T09:32:58.071068
+TKT0255,CUST0171,ORD0488,Product damaged,Customer contacted support for assistance.,closed,high,2026-11-30T09:32:58.071068,2026-11-30T09:32:58.071068
+TKT0256,CUST0065,ORD0506,Order delivery delay,Customer contacted support for assistance.,closed,normal,2026-11-16T09:32:58.071068,2026-11-16T09:32:58.071068
+TKT0257,CUST0020,ORD0416,Product replacement,Customer contacted support for assistance.,closed,normal,2026-11-29T09:32:58.071068,2026-11-29T09:32:58.071068
+TKT0258,CUST0161,ORD0135,Product damaged,Customer contacted support for assistance.,open,high,2026-10-15T09:32:58.071068,2026-10-15T09:32:58.071068
+TKT0259,CUST0050,ORD0128,Payment issue,Customer contacted support for assistance.,open,high,2026-11-24T09:32:58.071068,2026-11-24T09:32:58.071068
+TKT0260,CUST0016,ORD0033,Payment issue,Customer contacted support for assistance.,in_progress,normal,2026-11-12T09:32:58.071068,2026-11-12T09:32:58.071068
+TKT0261,CUST0182,ORD0425,Product damaged,Customer contacted support for assistance.,in_progress,low,2026-11-16T09:32:58.071068,2026-11-16T09:32:58.071068
+TKT0262,CUST0110,ORD0209,Order status enquiry,Customer contacted support for assistance.,open,low,2026-12-03T09:32:58.071068,2026-12-03T09:32:58.071068
+TKT0263,CUST0079,ORD0036,Order status enquiry,Customer contacted support for assistance.,open,high,2026-09-25T09:32:58.071068,2026-09-25T09:32:58.071068
+TKT0264,CUST0050,ORD0562,Payment issue,Customer contacted support for assistance.,in_progress,high,2026-10-30T09:32:58.071068,2026-10-30T09:32:58.071068
+TKT0265,CUST0154,ORD0061,Order delivery delay,Customer contacted support for assistance.,closed,high,2026-12-12T09:32:58.071068,2026-12-12T09:32:58.071068
+TKT0266,CUST0039,ORD0109,Order delivery delay,Customer contacted support for assistance.,in_progress,low,2026-10-01T09:32:58.071068,2026-10-01T09:32:58.071068
+TKT0267,CUST0078,ORD0226,Payment issue,Customer contacted support for assistance.,in_progress,normal,2026-12-03T09:32:58.071068,2026-12-03T09:32:58.071068
+TKT0268,CUST0109,ORD0506,Order delivery delay,Customer contacted support for assistance.,closed,normal,2026-09-25T09:32:58.071068,2026-09-25T09:32:58.071068
+TKT0269,CUST0178,ORD0308,Product damaged,Customer contacted support for assistance.,closed,high,2026-11-21T09:32:58.071068,2026-11-21T09:32:58.071068
+TKT0270,CUST0170,ORD0543,Order status enquiry,Customer contacted support for assistance.,closed,low,2026-10-31T09:32:58.071068,2026-10-31T09:32:58.071068
+TKT0271,CUST0044,ORD0103,Refund request,Customer contacted support for assistance.,in_progress,normal,2026-10-26T09:32:58.071068,2026-10-26T09:32:58.071068
+TKT0272,CUST0055,ORD0351,Warranty support,Customer contacted support for assistance.,open,normal,2026-12-07T09:32:58.071068,2026-12-07T09:32:58.071068
+TKT0273,CUST0132,ORD0543,Payment issue,Customer contacted support for assistance.,open,normal,2026-11-03T09:32:58.071068,2026-11-03T09:32:58.071068
+TKT0274,CUST0069,ORD0577,Refund request,Customer contacted support for assistance.,open,high,2026-10-15T09:32:58.071068,2026-10-15T09:32:58.071068
+TKT0275,CUST0145,ORD0131,Product damaged,Customer contacted support for assistance.,closed,normal,2026-11-10T09:32:58.071068,2026-11-10T09:32:58.071068
+TKT0276,CUST0169,ORD0478,Payment issue,Customer contacted support for assistance.,in_progress,high,2026-10-20T09:32:58.071068,2026-10-20T09:32:58.071068
+TKT0277,CUST0132,ORD0353,Order status enquiry,Customer contacted support for assistance.,closed,normal,2026-10-18T09:32:58.071068,2026-10-18T09:32:58.071068
+TKT0278,CUST0064,ORD0044,Product replacement,Customer contacted support for assistance.,in_progress,normal,2026-10-10T09:32:58.071068,2026-10-10T09:32:58.071068
+TKT0279,CUST0179,ORD0185,Order status enquiry,Customer contacted support for assistance.,closed,high,2026-10-19T09:32:58.071068,2026-10-19T09:32:58.071068
+TKT0280,CUST0186,ORD0111,Refund request,Customer contacted support for assistance.,open,high,2026-11-30T09:32:58.071068,2026-11-30T09:32:58.071068
+TKT0281,CUST0008,ORD0315,Refund request,Customer contacted support for assistance.,open,high,2026-11-23T09:32:58.071068,2026-11-23T09:32:58.071068
+TKT0282,CUST0043,ORD0523,Order status enquiry,Customer contacted support for assistance.,in_progress,high,2026-12-04T09:32:58.071068,2026-12-04T09:32:58.071068
+TKT0283,CUST0032,ORD0201,Refund request,Customer contacted support for assistance.,open,high,2026-11-01T09:32:58.071068,2026-11-01T09:32:58.071068
+TKT0284,CUST0174,ORD0417,Payment issue,Customer contacted support for assistance.,closed,high,2026-12-12T09:32:58.071068,2026-12-12T09:32:58.071068
+TKT0285,CUST0027,ORD0542,Order delivery delay,Customer contacted support for assistance.,closed,normal,2026-10-27T09:32:58.071068,2026-10-27T09:32:58.071068
+TKT0286,CUST0033,ORD0070,Product replacement,Customer contacted support for assistance.,in_progress,normal,2026-10-15T09:32:58.071068,2026-10-15T09:32:58.071068
+TKT0287,CUST0092,ORD0282,Order delivery delay,Customer contacted support for assistance.,closed,low,2026-09-20T09:32:58.071068,2026-09-20T09:32:58.071068
+TKT0288,CUST0066,ORD0548,Warranty support,Customer contacted support for assistance.,closed,low,2026-12-08T09:32:58.071068,2026-12-08T09:32:58.071068
+TKT0289,CUST0037,ORD0303,Order status enquiry,Customer contacted support for assistance.,open,high,2026-11-01T09:32:58.071068,2026-11-01T09:32:58.071068
+TKT0290,CUST0048,ORD0509,Order delivery delay,Customer contacted support for assistance.,open,low,2026-12-09T09:32:58.071068,2026-12-09T09:32:58.071068
+TKT0291,CUST0143,ORD0029,Order status enquiry,Customer contacted support for assistance.,open,low,2026-09-20T09:32:58.071068,2026-09-20T09:32:58.071068
+TKT0292,CUST0151,ORD0489,Product damaged,Customer contacted support for assistance.,open,low,2026-09-24T09:32:58.071068,2026-09-24T09:32:58.071068
+TKT0293,CUST0124,ORD0504,Product damaged,Customer contacted support for assistance.,closed,normal,2026-10-21T09:32:58.071068,2026-10-21T09:32:58.071068
+TKT0294,CUST0060,ORD0510,Order delivery delay,Customer contacted support for assistance.,closed,high,2026-09-26T09:32:58.071068,2026-09-26T09:32:58.071068
+TKT0295,CUST0049,ORD0124,Order delivery delay,Customer contacted support for assistance.,in_progress,normal,2026-12-02T09:32:58.071068,2026-12-02T09:32:58.071068
+TKT0296,CUST0079,ORD0012,Payment issue,Customer contacted support for assistance.,open,low,2026-09-21T09:32:58.071068,2026-09-21T09:32:58.071068
+TKT0297,CUST0159,ORD0100,Payment issue,Customer contacted support for assistance.,open,high,2026-09-27T09:32:58.071068,2026-09-27T09:32:58.071068
+TKT0298,CUST0023,ORD0018,Order status enquiry,Customer contacted support for assistance.,in_progress,normal,2026-12-04T09:32:58.071068,2026-12-04T09:32:58.071068
+TKT0299,CUST0142,ORD0374,Order delivery delay,Customer contacted support for assistance.,closed,high,2026-10-02T09:32:58.071068,2026-10-02T09:32:58.071068
+TKT0300,CUST0190,ORD0525,Product replacement,Customer contacted support for assistance.,in_progress,normal,2026-10-02T09:32:58.071068,2026-10-02T09:32:58.071068
+TKT_3DF12FD0B2,CUST0186,ORD0008,Order cancellation support,"I need help regarding my cancelled order ORD0008
+Resolution: Cancellation support request reviewed and resolved.",closed,normal,2026-12-15T09:49:41.732856,2026-12-15T09:51:04.454794

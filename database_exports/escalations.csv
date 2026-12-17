@@ -1,0 +1,2 @@
+﻿escalation_id,ticket_id,customer_id,reason,status,created_at
+ESC_8CA8B3B717,TKT_3DF12FD0B2,CUST0186,Customer requires human assistance with cancellation,pending,2026-12-15T09:50:21.608601
